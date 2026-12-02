@@ -1,0 +1,2 @@
+module AnonymousQuote4U {
+}
